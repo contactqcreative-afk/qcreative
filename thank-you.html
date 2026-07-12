@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thank You | Q Creative</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .thank-you-page {
+            min-height: 100vh;
+            padding: 100px 20px 40px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            background:
+                linear-gradient(90deg,
+                    #0e1622 0%,
+                    #102038 25%,
+                    #0f1828 50%,
+                    #102038 75%,
+                    #0e1622 100%);
+        }
+
+        .thank-you-box {
+            width: 100%;
+            max-width: 700px;
+
+            padding: 60px 40px;
+
+            border: 1px solid rgba(47, 140, 255, .35);
+            border-radius: 28px;
+
+            background:
+                radial-gradient(circle at top,
+                    rgba(47, 140, 255, .12),
+                    transparent 45%),
+                rgba(255, 255, 255, .03);
+
+            backdrop-filter: blur(14px);
+
+            box-shadow:
+                0 25px 80px rgba(0, 0, 0, .35),
+                0 0 35px rgba(47, 140, 255, .10);
+        }
+
+        .thank-you-icon {
+            width: 90px;
+            height: 90px;
+
+            margin: 0 auto 28px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border: 1px solid rgba(47, 140, 255, .45);
+            border-radius: 50%;
+
+            color: #2f8cff;
+            font-size: 42px;
+
+            box-shadow:
+                0 0 25px rgba(47, 140, 255, .30),
+                inset 0 0 20px rgba(47, 140, 255, .10);
+        }
+
+        .thank-you-box h1 {
+            margin-bottom: 20px;
+
+            color: #ffffff;
+            font-size: clamp(38px, 5vw, 64px);
+            font-weight: 400;
+            letter-spacing: 2px;
+        }
+
+        .thank-you-box p {
+            max-width: 520px;
+            margin: 0 auto;
+
+            color: rgba(255, 255, 255, .72);
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .thank-you-actions {
+            margin-top: 38px;
+
+            display: flex;
+            justify-content: center;
+        }
+
+        @media (max-width: 600px) {
+            .thank-you-box {
+                padding: 45px 24px;
+            }
+
+            .thank-you-box p {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="grain"></div>
+
+    <header>
+        <a href="index.html#home" class="brand">
+            <img src="./assets/logo.png" alt="Q Creative" class="site-logo">
+        </a>
+
+        <nav>
+            <a href="index.html#home">HOME</a>
+            <a href="index.html#about">ABOUT</a>
+            <a href="index.html#services">SERVICES</a>
+            <a href="index.html#work">PORTFOLIO</a>
+            <a href="index.html#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <main class="thank-you-page">
+
+        <div class="thank-you-box">
+
+            <div class="thank-you-icon">
+                ✓
+            </div>
+
+            <h1>Thank You!</h1>
+
+            <p>
+                Your message has been sent successfully.
+                I will get back to you as soon as possible.
+            </p>
+
+            <div class="thank-you-actions">
+                <a href="index.html#home" class="btn">
+                    BACK TO HOME
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
